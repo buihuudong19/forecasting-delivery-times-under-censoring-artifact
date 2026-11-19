@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Code for: Forecasting Delivery Times under Censoring: Conformal Upper Bounds and Rating-Aware Delivery Promises in E-Commerce"
+authors:
+  - name: "Anonymous"
+version: "1.0.0"
+date-released: "2026-11-19"
+license: MIT
+keywords: [forecasting, e-commerce, delivery promise, conformal prediction, censoring, IPCW, online ratings, prescriptive analytics, Olist]
+preferred-citation:
+  type: article
+  title: "Forecasting Delivery Times under Censoring: Conformal Upper Bounds and Rating-Aware Delivery Promises in E-Commerce"
+  authors:
+    - name: "Anonymous"
+  journal: "International Journal of Forecasting"
+  year: 2026
+  notes: "Manuscript under double-anonymised review"
