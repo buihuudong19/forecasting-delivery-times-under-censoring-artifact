@@ -9,6 +9,14 @@ authors:
 version: "1.0.0"
 date-released: "2026-11-19"
 license: MIT
+doi: "10.5281/zenodo.24363584"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24363584"
+    description: "All versions (concept DOI)"
+  - type: doi
+    value: "10.5281/zenodo.24363585"
+    description: "Version 1.0.0, the code of the article"
 repository-code: "https://github.com/buihuudong19/forecasting-delivery-times-under-censoring-artifact"
 keywords: [forecasting, e-commerce, delivery promise, conformal prediction, censoring, IPCW, online ratings, prescriptive analytics, Olist]
 preferred-citation:
