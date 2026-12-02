@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the article below."
-title: "Code for: Forecasting Delivery Times under Censoring: Conformal Upper Bounds and Rating-Aware Delivery Promises in E-Commerce"
+title: "Code for: Forecasting Censored Delivery Times with Conformal Upper Bounds for Rating-Aware Promises in E-Commerce"
 authors:
   - family-names: "Bui-Huu"
     given-names: "Dong"
     orcid: "https://orcid.org/0009-0007-6617-8505"
     affiliation: "Faculty of Management Information Systems, Ho Chi Minh University of Banking"
-version: "1.0.0"
-date-released: "2026-11-19"
+version: "1.0.1"
+date-released: "2026-12-02"
 license: MIT
 doi: "10.5281/zenodo.24363584"
 identifiers:
@@ -16,12 +16,12 @@ identifiers:
     description: "All versions (concept DOI)"
   - type: doi
     value: "10.5281/zenodo.24363585"
-    description: "Version 1.0.0, the code of the article"
+    description: "Version 1.0.0"
 repository-code: "https://github.com/buihuudong19/forecasting-delivery-times-under-censoring-artifact"
 keywords: [forecasting, e-commerce, delivery promise, conformal prediction, censoring, IPCW, online ratings, prescriptive analytics, Olist]
 preferred-citation:
   type: article
-  title: "Forecasting Delivery Times under Censoring: Conformal Upper Bounds and Rating-Aware Delivery Promises in E-Commerce"
+  title: "Forecasting Censored Delivery Times with Conformal Upper Bounds for Rating-Aware Promises in E-Commerce"
   authors:
     - family-names: "Bui-Huu"
       given-names: "Dong"
