@@ -1,16 +1,16 @@
-# Forecasting Delivery Times under Censoring: code and outputs
+# Forecasting Censored Delivery Times: code and outputs
 
 Replication package for the article
 
-> *Forecasting Delivery Times under Censoring: Conformal Upper Bounds and Rating-Aware Delivery Promises in
-> E-Commerce.* Manuscript under double-anonymised review at *International Journal of Forecasting*.
+> *Forecasting Censored Delivery Times with Conformal Upper Bounds for Rating-Aware Promises in E-Commerce.*
+> Manuscript under double-anonymised review at *International Journal of Forecasting*.
 
 This is an anonymised copy for review: the names of the authors and the links to the public repository and its archive
 are withheld until the review is complete.
 
 The repository contains the code that rebuilds the study sample from the public Olist data, runs every experiment and
 check, and regenerates every table, figure and number reported in the article, together with the outputs of the
-reported run. Release v1.0.0 is the version used in the article.
+reported run. Release v1.0.1 is the version used in the article.
 
 ## Contents
 
@@ -178,9 +178,12 @@ of each research question with their source tables, and `outputs/manuscript/TABL
   around the end of the sequence of windows, so that the first and last windows are drawn as often as the others; the
   stages `inference` to `manifest` were run again (code hash `3b64fdd5c09a`), which changed bootstrap intervals and
   p-values but no estimate. Last, the header comments of 15 source files were reworded and the stage `manifest` was
-  run again (code hash `c48ef957de35`, the code of release v1.0.0, recorded in `outputs/manifest.json`); no statement
+  run again (code hash `c48ef957de35`, the code of releases v1.0.0 and v1.0.1, recorded in `outputs/manifest.json`); no statement
   of the code changed. Every estimate of the first run kept its value; the code that fits the main models is the same
   in all runs.
+- Release v1.0.1 differs from v1.0.0 only in `tools/gen_results_tex.py`, which now prints the mean upper tail share
+  (`\TailUpMean`) with two decimals and the 95% interval of the shortest single model at Olist's coverage
+  (`\RqOneFBestCi`) with three decimals, whose upper end lies just below zero. No value, output or hash changed.
 - The quantile average and the wider tuning grids were introduced after a pilot run that used origins of both 2017
   and 2018 (`tools/pilot_tuning_ensemble.py`; outputs in `docs/evidence/pilot_tuning_2026-10-31`). The members of the
   quantile average were then chosen on the 2017 origins by the rule in `config.yaml` (check C12). The 2018 comparisons

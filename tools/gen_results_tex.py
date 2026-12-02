@@ -178,7 +178,7 @@ for w in win:
     obs_s.append(tail_share(F, o_, K)[0]); up_s.append(tail_share(F, o_, K, mode="upper")[0])
     mk = (F["purchase_ts"] >= o_ - pd.Timedelta(days=K + 28)) & (F["purchase_ts"] < o_ - pd.Timedelta(days=K))
     X = F[mk & F["delivered"]]; fin_s.append(float((X["Y"] >= K).mean()))
-m("TailObsMean", pct(np.mean(obs_s), 2)); m("TailFinMean", pct(np.mean(fin_s), 2)); m("TailUpMean", pct(np.mean(up_s), 1))
+m("TailObsMean", pct(np.mean(obs_s), 2)); m("TailFinMean", pct(np.mean(fin_s), 2)); m("TailUpMean", pct(np.mean(up_s), 2))
 m("TailGapPoints", f"{100 * (np.mean(fin_s) - np.mean(obs_s)):.1f}", "final-snapshot minus observed tail share (pp)")
 Cw = r("rq1_calibration_weights.csv")
 m("CalNMean", big(Cw["n_cal"].mean())); m("CalNeffMean", big(Cw["n_eff"].mean()))
@@ -229,7 +229,7 @@ Ff = C[C.family.str.startswith("RQ1-F")].copy(); Ff["v"] = Ff.contrast.str.repla
 single = Ff[Ff.v != ens].sort_values("mean").iloc[0]
 m("RqOneFBestLabel", VAR[single["v"]].replace("(plain)", "trained without weights").replace("(IPCW)", "with IPCW"),
   "single model with the shortest promise at Olist's coverage")
-m("RqOneFBest", num(single["mean"])); m("RqOneFBestCi", ci(single["ci_lo"], single["ci_hi"])); m("RqOneFBestHolm", holm(single["p_holm"]))
+m("RqOneFBest", num(single["mean"])); m("RqOneFBestCi", ci(single["ci_lo"], single["ci_hi"], 3), "three decimals: the upper end lies just below zero"); m("RqOneFBestHolm", holm(single["p_holm"]))
 e = Ff[Ff.v == ens].iloc[0]
 m("RqOneEnsGap", num(e["mean"])); m("RqOneEnsGapAbs", f"{abs(e['mean']):.1f}"); m("RqOneEnsGapCi", ci(e["ci_lo"], e["ci_hi"]))
 m("RqOneEnsGapHolm", holm(e["p_holm"]))
